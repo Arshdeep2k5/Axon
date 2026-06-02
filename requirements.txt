@@ -1,0 +1,6 @@
+pillow
+pyautogui
+requests
+psutil
+pyperclip
+PyQt6
